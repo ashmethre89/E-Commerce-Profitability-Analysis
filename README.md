@@ -7,8 +7,7 @@ The company did $1M+ in gross revenue over the past two years, but net margins h
 ## 2. Objective: 
 Perform profitability analysis by connecting order-level transaction data with product costs and marketing spend to find out where the company is actually making (and losing) money. Three datasets: order-level transactions, a product catalog with cost data, and monthly marketing spend by platform
 
-## 3. Insights
-Questions to Answer:
+## 3. Business Questions:
 1. What is the average profit margin by product category? Which categories are the most and least profitable, and what is driving the difference (product cost, shipping, returns, or discounts)?
 
 2. How does profitability differ across sales channels (Website, Mobile App, Marketplace, Social Commerce)? Which channel has the best and worst profit per order after accounting for platform fees?
