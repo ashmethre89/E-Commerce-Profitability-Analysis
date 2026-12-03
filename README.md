@@ -19,7 +19,10 @@ Questions to Answer:
 
 5. If the CEO asked you to cut 20% of the marketing budget, which platforms and months would you recommend reducing spend on? Support your recommendation with data.
 
-•  Profit by category and channel (after all costs)
-•  Top performing Marketing platform
-•  Total revenue lost to returns
-•  Impact of returns on net margin
+  •  Profit by category and channel (after all costs)
+
+  •  Top performing Marketing platform
+
+  •  Total revenue lost to returns
+
+  •  Impact of returns on net margin
