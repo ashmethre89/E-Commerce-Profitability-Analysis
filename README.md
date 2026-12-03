@@ -4,8 +4,8 @@ While top-line revenue looks healthy, the CEO suspects that not all product cate
 
 The company did $1M+ in gross revenue over the past two years, but net margins have been shrinking. The CEO wants to know which product categories and sales channels are truly profitable after all costs, which marketing platforms are delivering the best return on ad spend, and whether the return rate is eating into margins.
 
-## 2. Objective: Perform profitability analysis by connecting order-level transaction data with product costs and marketing spend to find out where the company is actually making (and losing) money.
-Three datasets: order-level transactions, a product catalog with cost data, and monthly marketing spend by platform
+## 2. Objective: 
+Perform profitability analysis by connecting order-level transaction data with product costs and marketing spend to find out where the company is actually making (and losing) money. Three datasets: order-level transactions, a product catalog with cost data, and monthly marketing spend by platform
 
 ## 3. Insights
 Questions to Answer:
