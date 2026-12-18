@@ -26,7 +26,7 @@ Perform profitability analysis by connecting order-level transaction data with p
 
   •  Impact of returns on net margin
 
-### Key Business Insights
+## 4. Key Business Insights:
 
 1. **Overall Profitability:** The business generated $277.97K in gross revenue and $236.32K in net revenue across 2,000 orders, resulting in $56.33K in profit and an overall profit margin of 23.84%.
 
@@ -38,7 +38,7 @@ Perform profitability analysis by connecting order-level transaction data with p
 
 5. **Marketing Effectiveness:** Marketing spend of approximately $503.5K generated $8.15M in attributed revenue, with an overall ROAS of 16.18. Performance varies significantly across platforms, highlighting opportunities to improve budget allocation.
 
-### Business Recommendations
+## 5. Business Recommendations:
 
 1. **Optimize Major Cost Drivers:** Focus on supplier negotiations, product sourcing, and shipping efficiency to address the largest contributors to total costs.
 
