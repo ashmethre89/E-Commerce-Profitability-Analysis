@@ -26,9 +26,6 @@ Perform profitability analysis by connecting order-level transaction data with p
 
   •  Impact of returns on net margin
 
-# E-commerce Profitability Analysis
-## Key Insights & Business Recommendations
-
 ### Key Business Insights
 
 1. **Overall Profitability:** The business generated $277.97K in gross revenue and $236.32K in net revenue across 2,000 orders, resulting in $56.33K in profit and an overall profit margin of 23.84%.
